@@ -1,0 +1,51 @@
+{
+  "name": "PaperSama's Afilmory",
+  "title": "PaperSama's Afilmory",
+  "description": "Capturing moments in life, documenting daily warmth and emotions through my lens.",
+  "url": "https://photo.papernetwork.top/",
+  "accentColor": "#86c9ae",
+  "viewer": {
+    "regions": {
+      "accentSource": "system",
+      "labelPlacement": "edge"
+    }
+  },
+  "author": {
+    "name": "Papersama",
+    "url": "https://papernetwork.top/",
+    "avatar": "https://papernetwork.top/upload/e37610c5-030c-411c-bbff-003b09ae4f4e.png"
+  },
+  "social": {
+    "github": "https://github.com/PaperSama2333/",
+    "twitter": ""
+  },
+  "feed": {
+    "folo": {
+      "challenge": {
+        "feedId": "",
+        "userId": ""
+      }
+    }
+  },
+  "map": [
+    "maplibre"
+  ],
+  "mapStyle": "builtin",
+  "mapProjection": "mercator",
+  "beian": {
+    "icp": {
+      "enabled": false,
+      "number": "XICP备xxxxxxxx号",
+      "link": "https://beian.miit.gov.cn/"
+    },
+    "police": {
+      "enabled": false,
+      "number": "X公网安备xxxxxxxxxxxxxx号",
+      "code": "xxxxxxxxxxxxxx",
+      "icon": "https://example.com/beian.png"
+    }
+  },
+  "telemetry": {
+    "vibeloft": true
+  }
+}
